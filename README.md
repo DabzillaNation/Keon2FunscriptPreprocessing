@@ -1,6 +1,10 @@
 # Keon2FunscriptPreprocessing Description
 The current firmware for the keon 2 is prone to pausing during fast movements, this preprocessing script will limit funscripts to what the keon 2 can currently handle. Hopefully future firmware fixes address these issues.
 
+The Keon 2 currently has 2 limits:
+- Max Movement Speed Limit
+- BLE command spacing limit
+
 What the script does:
 - Leaves normal sections 100% untouched: Any part of the script slower than max_speed_us with spacing >= min_dt_ms is preserved with exact original timestamps and positions.
 - Thins ultra-dense ramps: Drops intermediate non-reversal points closer together than min_dt_ms (keeping all peaks and valleys) so BLE isn't flooded.
