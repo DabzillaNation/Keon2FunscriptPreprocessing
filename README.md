@@ -12,14 +12,14 @@ What the script does:
 - Center-scales & clamps excessive speeds (> max_speed_us): Fast bursts that exceed max_speed_us are scaled symmetrically around their local midpoint (converting impossible full strokes into centered partial strokes instead of slamming into one end or getting rejected by firmware).
 
 The two tuning parameters:
-1. 1st number — max_speed_us (default 360, units/sec on 0–100 scale):
+1. **1st number — max_speed_us (default 360, units/sec on 0–100 scale):**
 - Caps how fast any single stroke can ask the Keon 2 to move (100 u/s = 1 full 95 mm stroke per second).
 - Tuning guide:
   - 340–360: Smoothest for long, sustained rapid bursts (matches your 351 u/s Test B sweet spot).
   - 400–450: Faster punchy strokes, with occasional light skipping only if combined with short dt.
   - \>= 480: Starts to hits the Keon 2's firmware rejection wall (stops moving).
 
-2. 2nd number — min_dt_ms (default 175, milliseconds):
+2. **2nd number — min_dt_ms (default 175, milliseconds):**
 - Sets the minimum time gap between consecutive actions/reversals.
 - Tuning guide:
   - 170–200: Cleanest Polled playback with zero clicking/skipping (175 default).
