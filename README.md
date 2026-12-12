@@ -27,7 +27,7 @@ The two tuning parameters:
   - \<= 110: Triggers heavy skipping on the Keon 2 even at low speeds.
  
   # How to run this Preprocessing script:
-  - Get python script in this repo and go to where you downloaded the script and run the following command on your selected funscript or folder, the only requirement is python:
+  - Get python script in this repo and go to where you downloaded the script and run the following command on your selected funscript or folder, the only requirement is python, if you don't put in any parameters it will use the defaults 360 and 175 which are a bit conservative:
 
    `python keon2_prep.py <script_or_folder> [max_speed_us] [min_dt_ms]`
 
