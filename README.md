@@ -33,3 +33,5 @@ The two tuning parameters:
 
 it will output a new funscript with the same name but with _keon2 appended to the end.
   
+# Extras:
+There's a community patch for initface that allows for faster speeds without dropping strokes allowing for this preprocessing script parameters to be set to 600 120. Just replace the rust_lib_intiface_central.dll in the initface install folder (Only for Intiface Central 3.2.2+46 Windows x64.), I'm sure this one will eventually be added to initface itself: https://drive.google.com/file/d/1YYXv8AkNdNWK3X-4X5mcDBlcL7KEovRr/view?usp=sharing
